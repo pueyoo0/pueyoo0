@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Todo lo que practico es en laboratorios propios o plataformas autorizadas">
+<title>Todo lo que practico es en laboratorios propios o plataformas autorizadas</title>
+<defs>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#fff" stroke-opacity=".028"/></pattern>
+<radialGradient id="glow" cx="88%" cy="-5%" r="65%"><stop offset="0" stop-color="#ff2d46" stop-opacity=".17"/><stop offset="1" stop-color="#ff2d46" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+.mono{font-family:'JetBrains Mono','Ubuntu Mono','DejaVu Sans Mono',Menlo,Consolas,monospace} .sans{font-family:'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif} .pre{white-space:pre}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{fill-opacity:0}}
+@keyframes flow{from{transform:translateX(-80px)}to{transform:translateX(1080px)}}
+.c{animation:pop .6s ease-out both} .cur{animation:blink 1s steps(2) infinite} .r{animation:flow linear infinite}
+
+</style>
+<rect x=".5" y=".5" width="999" height="149" rx="16" fill="#0b0b0e" stroke="#25252d"/>
+<rect x=".5" y=".5" width="999" height="149" rx="16" fill="url(#grid)"/>
+<rect x=".5" y=".5" width="999" height="149" rx="16" fill="url(#glow)"/>
+<rect x="36" y="28" width="928" height="94" rx="3" fill="#000" stroke="#2b2b2b"/><defs><clipPath id="f1"><rect x="38" y="46" height="28" width="0"><animate attributeName="width" values="0;0;924;924;0" keyTimes="0;.04;.30;.95;1" dur="14s" repeatCount="indefinite"/></rect></clipPath></defs><g clip-path="url(#f1)"><text x="56" y="66" class="mono pre" xml:space="preserve" font-size="13" fill="#e8e8e8"><tspan fill="#8ae234" font-weight="700">pueyo@pueyo-lab</tspan>:<tspan fill="#729fcf" font-weight="700">~</tspan>$ echo "Todo lo que practico es en laboratorios propios o plataformas autorizadas."</text></g><text x="56" y="92" class="mono pre" xml:space="preserve" font-size="13" fill="#e8e8e8" opacity="0">Todo lo que practico es en laboratorios propios o plataformas autorizadas.<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.34;.35;.95;1" dur="14s" repeatCount="indefinite"/></text><g opacity="0"><text x="56" y="112" class="mono pre" xml:space="preserve" font-size="13" fill="#e8e8e8"><tspan fill="#8ae234" font-weight="700">pueyo@pueyo-lab</tspan>:<tspan fill="#729fcf" font-weight="700">~</tspan>$ <tspan class="cur" fill="#e8e8e8">█</tspan></text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.40;.41;.95;1" dur="14s" repeatCount="indefinite"/></g>
+</svg>
