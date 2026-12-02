@@ -2,12 +2,11 @@
 
 <img src="assets/header.svg" alt="pueyoo0 · Pienso como un atacante, trabajo como un sysadmin" width="100%">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ff2d46?style=for-the-badge&labelColor=0b0b0e&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-carrascosa-pueyo-b160243b2)
-[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-ff2d46?style=for-the-badge&labelColor=0b0b0e&logo=hackthebox&logoColor=white)](https://profile.hackthebox.com/profile/019cbf27-e3a1-71e9-b103-e435ea63c05f)
-[![Credly](https://img.shields.io/badge/Credly-ff2d46?style=for-the-badge&labelColor=0b0b0e&logo=credly&logoColor=white)](https://www.credly.com/users/alex-carrascosa/badges/credly)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ff2d46?style=for-the-badge&labelColor=0b0b0e&logo=githubpages&logoColor=white)](https://pueyoo0.github.io)
-
-📧 [**acarrascosapueyo@gmail.com**](mailto:acarrascosapueyo@gmail.com)
+<a href="https://www.linkedin.com/in/alex-carrascosa-pueyo-b160243b2"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="50"></a>
+<a href="https://profile.hackthebox.com/profile/019cbf27-e3a1-71e9-b103-e435ea63c05f"><img src="assets/btn-htb.svg" alt="Hack The Box" height="50"></a>
+<a href="https://www.credly.com/users/alex-carrascosa/badges/credly"><img src="assets/btn-credly.svg" alt="Credly" height="50"></a>
+<a href="https://pueyoo0.github.io"><img src="assets/btn-web.svg" alt="Portfolio" height="50"></a>
+<a href="mailto:acarrascosapueyo@gmail.com"><img src="assets/btn-mail.svg" alt="Email" height="50"></a>
 
 </div>
 
