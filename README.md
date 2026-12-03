@@ -16,6 +16,6 @@
 
 <img src="assets/tools.svg" alt="Herramientas y habilidades: Nmap, Burp Suite, Metasploit, Python, Docker, WireGuard y más" width="100%">
 
-<img src="assets/proyectos.svg" alt="Proyectos: recon, infraestructura segura para 150 usuarios y pentest a Metasploitable 2; write-ups próximamente" width="100%">
+<img src="assets/proyectos.svg" alt="Proyectos: recon y mini-nortelog-k8s (Kubernetes con k3d); write-up de TryHackMe Blue" width="100%">
 
 <img src="assets/footer.svg" alt="Todo lo que practico es en laboratorios propios o plataformas autorizadas" width="100%">
