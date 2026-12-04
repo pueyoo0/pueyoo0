@@ -18,4 +18,12 @@
 
 <a href="https://pueyoo0.github.io/#writeups"><img src="assets/proyectos.svg?v=3" alt="Proyectos: recon y mini-nortelog-k8s (Kubernetes con k3d); write-ups de TryHackMe Blue y de Mini NorteLog" width="100%"></a>
 
+<div align="center">
+
+<a href="https://github.com/pueyoo0/mini-nortelog-k8s"><img src="assets/btn-repo-k8s.svg" alt="Repositorio mini-nortelog-k8s" height="50"></a>
+<a href="https://pueyoo0.github.io/writeups/k8s-mini-nortelog.html"><img src="assets/btn-wu-k8s.svg" alt="Write-up de Mini NorteLog" height="50"></a>
+<a href="https://pueyoo0.github.io/writeups/thm-blue.html"><img src="assets/btn-wu-blue.svg" alt="Write-up de TryHackMe Blue" height="50"></a>
+
+</div>
+
 <img src="assets/footer.svg" alt="Todo lo que practico es en laboratorios propios o plataformas autorizadas" width="100%">
