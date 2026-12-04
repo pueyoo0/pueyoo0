@@ -18,4 +18,10 @@
 
 <img src="assets/proyectos.svg" alt="Proyectos: recon y mini-nortelog-k8s (Kubernetes con k3d); write-up de TryHackMe Blue" width="100%">
 
+<div align="center">
+
+**[mini-nortelog-k8s: Kubernetes con k3d, con pipeline y pruebas documentadas ↗](https://github.com/pueyoo0/mini-nortelog-k8s)**
+
+</div>
+
 <img src="assets/footer.svg" alt="Todo lo que practico es en laboratorios propios o plataformas autorizadas" width="100%">
