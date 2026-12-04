@@ -16,7 +16,7 @@
 
 <img src="assets/tools.svg" alt="Herramientas y habilidades: Nmap, Burp Suite, Metasploit, Python, Docker, WireGuard y más" width="100%">
 
-<a href="https://pueyoo0.github.io/#writeups"><img src="assets/proyectos.svg?v=4" alt="Proyectos: recon y mini-nortelog-k8s (Kubernetes con k3d); write-ups de TryHackMe Blue, Mini NorteLog y El WiFi trampa" width="100%"></a>
+<a href="https://pueyoo0.github.io/#writeups"><img src="assets/proyectos.svg?v=5" alt="Proyectos: recon y mini-nortelog-k8s (Kubernetes con k3d); write-ups de TryHackMe Blue, Mini NorteLog y El WiFi trampa" width="100%"></a>
 
 <div align="center">
 
