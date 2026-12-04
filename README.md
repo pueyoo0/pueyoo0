@@ -16,12 +16,6 @@
 
 <img src="assets/tools.svg" alt="Herramientas y habilidades: Nmap, Burp Suite, Metasploit, Python, Docker, WireGuard y más" width="100%">
 
-<img src="assets/proyectos.svg" alt="Proyectos: recon y mini-nortelog-k8s (Kubernetes con k3d); write-ups de TryHackMe Blue y de Mini NorteLog" width="100%">
-
-<div align="center">
-
-**[mini-nortelog-k8s: Kubernetes con k3d, con pipeline y pruebas documentadas ↗](https://github.com/pueyoo0/mini-nortelog-k8s)**
-
-</div>
+<a href="https://pueyoo0.github.io/#writeups"><img src="assets/proyectos.svg?v=3" alt="Proyectos: recon y mini-nortelog-k8s (Kubernetes con k3d); write-ups de TryHackMe Blue y de Mini NorteLog" width="100%"></a>
 
 <img src="assets/footer.svg" alt="Todo lo que practico es en laboratorios propios o plataformas autorizadas" width="100%">
