@@ -16,7 +16,7 @@
 
 <img src="assets/tools.svg" alt="Herramientas y habilidades: Nmap, Burp Suite, Metasploit, Python, Docker, WireGuard y más" width="100%">
 
-<img src="assets/proyectos.svg" alt="Proyectos: recon y mini-nortelog-k8s (Kubernetes con k3d); write-up de TryHackMe Blue" width="100%">
+<img src="assets/proyectos.svg" alt="Proyectos: recon y mini-nortelog-k8s (Kubernetes con k3d); write-ups de TryHackMe Blue y de Mini NorteLog" width="100%">
 
 <div align="center">
 
