@@ -10,7 +10,7 @@
 
 </div>
 
-<img src="assets/ruta.svg" alt="La ruta: eJPT en curso; después CPTS, CWPE (Wi-Fi), CRTO, CRTL y MalDev" width="100%">
+<img src="assets/ruta.svg" alt="La ruta: eJPT en curso; después CPTS, CRTO, CWPE (Wi-Fi), OSWP y GAWN" width="100%">
 
 <img src="assets/certs.svg" alt="Certificaciones: Aptis C1, NSE 2 y AWS Cloud Architecting hechas; eJPT al 90 % en curso y CPTS siguiente" width="100%">
 
